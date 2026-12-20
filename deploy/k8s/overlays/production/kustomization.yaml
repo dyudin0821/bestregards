@@ -13,7 +13,7 @@ images:
     # Deploy by digest: the "Image" summary of the image workflow prints it. Verify it first:
     #   gh attestation verify oci://ghcr.io/<owner>/bestregards@sha256:<digest> --repo <owner>/bestregards
     # Until the first image exists, "main" stands in; replace it with `digest: sha256:...`.
-    newTag: main
+    newTag: main@sha256:92f82c62378f83e8b0e5cd87dfbfd65cbe60931eefcb72321a05f55da9a84d6c
 
 patches:
   - target: {kind: ConfigMap, name: bestregards}
